@@ -1,0 +1,111 @@
+/* Default homepage background */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-image: url("https://images.pexels.com/photos/531756/pexels-photo-531756.jpeg?cs=srgb&dl=pexels-pixabay-531756.jpg&fm=jpg");
+  background-size: cover;
+  background-position: center;
+  transition: background 0.6s ease-in-out;
+}
+
+/* Weather backgrounds */
+.sunny-bg {
+  background-image: url("https://images.unsplash.com/photo-1501973801540-537f08ccae7b");
+}
+
+.cloudy-bg {
+  background-image: url("https://images.unsplash.com/photo-1500382017468-9049fed747ef");
+}
+
+.rainy-bg {
+  background-image: url("https://images.unsplash.com/photo-1527766833261-b09c3163a791");
+}
+
+.snow-bg {
+  background-image: url("https://images.unsplash.com/photo-1608889175123-779f1ffc8249");
+}
+
+/* Container */
+.container {
+  background: rgba(255, 255, 255, 0.18);
+  backdrop-filter: blur(10px);
+  border-radius: 16px;
+  padding: 30px 40px;
+  max-width: 420px;
+  width: 90%;
+  text-align: center;
+}
+
+/* Inputs */
+input[type="text"] {
+  padding: 12px 15px;
+  width: 80%;
+  border: none;
+  border-radius: 10px;
+  font-size: 1rem;
+  outline: none;
+}
+
+button {
+  padding: 12px 20px;
+  margin-top: 15px;
+  background: #0974f1;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #065ec4;
+}
+
+/* Weather Card (white-only like Dribbble design) */
+.weather-card {
+  margin-top: 25px;
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 30px 20px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+  text-align: center;
+}
+
+.weather-card h2 {
+  font-size: 1.8rem;
+  margin: 0;
+}
+
+.temperature {
+  font-size: 4rem;
+  font-weight: bold;
+  margin: 10px 0;
+  color: #333;
+}
+
+.weather-icon {
+  width: 100px;
+  margin: 10px auto;
+}
+
+.weather-condition {
+  font-size: 1.3rem;
+  color: #555;
+}
+
+/* Responsiveness */
+@media (max-width: 480px) {
+  .container {
+    padding: 20px;
+  }
+
+  .temperature {
+    font-size: 3.2rem;
+  }
+}
